@@ -1,0 +1,15 @@
+# This is workflow name
+name: Hello
+
+#runs on a trigger
+on:
+    push:
+        branches:[main]
+
+# These are jobs inside the workflow
+   greet:
+       # this is github runner,each job runs on a runner
+       runs-on: ubuntu-latest
+       steps:
+         -name: say hello to users
+          run: echo "Hello Dosto"
